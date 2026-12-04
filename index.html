@@ -807,7 +807,7 @@
                 icon: "fa-bolt text-hb-cyan", btnIcon: "fa-bolt text-hb-cyan",
                 img: "/images/fpv-avata360.jpg",
                 alt: "DJI Avata 360 360° FPV drone in flight",
-                tag: "MODE: FPV FLY-THROUGH STREAM",
+                tag: "",
                 metric: "8K/60 · 360°",
                 coords: "SPEED: 41 mph",
                 title: "Immersive 360° FPV Flight Stream",
@@ -846,7 +846,7 @@
             const d = sensorDataMap[mode];
             document.getElementById('sensorDisplayImage').src = d.img;
             document.getElementById('sensorDisplayImage').alt = d.alt || d.title;
-            document.getElementById('sensorTag').innerText = d.tag;
+            document.getElementById('sensorTag').innerText = d.tag; document.getElementById('sensorTag').parentElement.style.display = d.tag ? '' : 'none';
             document.getElementById('sensorMetric').innerText = d.metric; document.getElementById('sensorMetric').parentElement.style.display = d.metric ? '' : 'none';
             document.getElementById('sensorCoordinates').innerText = d.coords;
             document.getElementById('sensorCoordinatesBox').style.display = d.coords ? '' : 'none';
