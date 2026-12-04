@@ -272,17 +272,11 @@
                         <i class="fa-solid fa-video"></i>
                         Immersive & Commercial Media
                     </button>
-                    <button onclick="switchServiceCategory('remote')" id="tab-remote" role="tab"
-                            class="service-tab-btn px-5 py-3 rounded-xl font-semibold text-sm transition-all flex items-center gap-2 text-slate-300 hover:text-white hover:bg-slate-800/50">
-                        <i class="fa-solid fa-tower-broadcast"></i>
-                        Remote & Live Operations
-                    </button>
                 </div>
             </div>
 
             <div id="category-enterprise" class="service-category-panel grid grid-cols-1 md:grid-cols-3 gap-8"></div>
             <div id="category-media" class="service-category-panel hidden grid grid-cols-1 md:grid-cols-3 gap-8"></div>
-            <div id="category-remote" class="service-category-panel hidden grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto"></div>
 
         </div>
     </section>
@@ -689,24 +683,6 @@
                     bullets: ["Ground & Aerial Dual Operator Setup", "Professional Wireless Audio Recording", "Color Grading & Editing Packages"],
                     tag: "Cinema Production",
                     modal: ["Dual-operator ground and aerial filming", "Isolated multi-track wireless audio stems", "Color-graded 4K master video file", "Brand motion graphic intro and outro"]
-                }
-            ],
-            remote: [
-                {
-                    icon: "fa-satellite-dish", box: "bg-cyan-500/10 border-cyan-500/30 text-hb-cyan",
-                    title: "Off-Grid Live Streaming",
-                    desc: "High-definition live video from remote locations straight to client dashboards, broadcast newsrooms, or incident command centers.",
-                    bullets: ["Starlink Satellite Data Uplink", "Encrypted Ultra-Low-Latency SRT / RTMP", "Emergency & Live Event Readiness"],
-                    tag: "Starlink Uplink",
-                    modal: ["Encrypted low-latency SRT / RTMP stream", "Multi-viewer cloud dashboard access", "Direct ground crew voice comms link", "Full HD continuous cloud recording"]
-                },
-                {
-                    icon: "fa-cloud-arrow-up", box: "bg-orange-500/10 border-orange-500/30 text-orange-400",
-                    title: "Rapid On-Site Data Transfer",
-                    desc: "Real-time edge processing and instant cloud upload so off-site engineering teams can review critical data live from the field.",
-                    bullets: ["On-Field Mobile Workstation Processing", "High-Bandwidth Cloud Upload Node", "Immediate CAD / GIS Review"],
-                    tag: "Field Edge Compute",
-                    modal: ["In-field mobile edge workstation processing", "High-speed satellite or cellular upload link", "Immediate field diagnostic reports", "Secure cloud vault download link"]
                 }
             ]
         };
