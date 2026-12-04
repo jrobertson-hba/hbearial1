@@ -800,10 +800,10 @@
             photogrammetry: {
                 label: "3D Point Cloud / Orthomosaic", sub: "Survey-Grade Site Elevation",
                 icon: "fa-layer-group text-hb-cyan", btnIcon: "fa-layer-group text-hb-cyan",
-                img: "/images/point-cloud-ortho.jpg",
+                img: "/images/point-cloud-ortho.jpg", alt: "Orthomosaic and 3D point cloud views of a residential subdivision under construction in Stockbridge, GA",
                 tag: "MODE: 3D MESH POINT CLOUD",
-                metric: "GSD: 0.29 in/px",
-                coords: "ELEV: 789 ft MSL",
+                metric: "",
+                coords: "",
                 title: "Survey-Grade Photogrammetry Model",
                 desc: "Volume analysis, topographic contours, and CAD/GIS spatial mapping delivered in feet and cubic yards."
             },
@@ -852,7 +852,7 @@
             document.getElementById('sensorDisplayImage').src = d.img;
             document.getElementById('sensorDisplayImage').alt = d.alt || d.title;
             document.getElementById('sensorTag').innerText = d.tag;
-            document.getElementById('sensorMetric').innerText = d.metric;
+            document.getElementById('sensorMetric').innerText = d.metric; document.getElementById('sensorMetric').parentElement.style.display = d.metric ? '' : 'none';
             document.getElementById('sensorCoordinates').innerText = d.coords;
             document.getElementById('sensorCoordinatesBox').style.display = d.coords ? '' : 'none';
             document.getElementById('sensorIcon').className = `fa-solid ${d.icon} text-xl`;
