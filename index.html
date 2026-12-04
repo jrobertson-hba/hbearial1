@@ -3,45 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HBAerial | Enterprise Aerial Solutions & Spatial Analytics</title>
-    <meta name="description" content="HBAerial flies the DJI Matrice 4T for thermal inspections, survey-grade mapping, construction tracking, and FPV media, plus interior and exterior ground imaging and assessment.">
-    <script src="https://cdn.tailwindcss.com"></script>
+    <title>HB Aerial | Aerial, FPV & Ground Imaging in Atlanta, GA</title>
+    <meta name="description" content="HB Aerial flies the DJI Matrice 4T for thermal inspections, survey-grade mapping, construction tracking, and FPV media, plus interior and exterior ground imaging and assessment.">
+    <link rel="icon" type="image/webp" href="/images/hba-logo.webp">
+    <link rel="apple-touch-icon" href="/images/hba-logo.webp">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="HB Aerial">
+    <meta property="og:url" content="https://www.hbaerial.com/">
+    <meta property="og:title" content="HB Aerial | Aerial, FPV & Ground Imaging in Atlanta, GA">
+    <meta property="og:description" content="Thermal inspections, survey-grade mapping, FPV fly-throughs, and interior and exterior ground imaging and assessment. Veteran-owned and FAA Part 107 certified.">
+    <meta property="og:image" content="https://www.hbaerial.com/images/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="/css/site.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        hb: {
-                            dark: '#080C14',
-                            card: '#0F172A',
-                            border: '#1E293B',
-                            cyan: '#00F0FF',
-                            blue: '#2563EB',
-                            amber: '#F59E0B',
-                            emerald: '#10B981',
-                            purple: '#A855F7',
-                            slate: '#94A3B8'
-                        }
-                    },
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                        mono: ['JetBrains Mono', 'monospace']
-                    }
-                }
-            }
-        }
-    </script>
 
     <style>
         ::-webkit-scrollbar { width: 8px; }
         ::-webkit-scrollbar-track { background: #080C14; }
         ::-webkit-scrollbar-thumb { background: #1E293B; border-radius: 4px; }
-        ::-webkit-scrollbar-thumb:hover { background: #00F0FF; }
+        ::-webkit-scrollbar-thumb:hover { background: #22D3EE; }
 
         html { scroll-padding-top: 6rem; }
 
@@ -58,8 +44,8 @@
             transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
         }
         .glass-card:hover {
-            border-color: rgba(0, 240, 255, 0.4);
-            box-shadow: 0 0 25px rgba(0, 240, 255, 0.15);
+            border-color: rgba(34, 211, 238, 0.4);
+            box-shadow: 0 0 25px rgba(34, 211, 238, 0.15);
             transform: translateY(-3px);
         }
         .grid-bg {
@@ -73,7 +59,7 @@
             position: absolute;
             top: -50%; left: -50%;
             width: 200%; height: 200%;
-            background: conic-gradient(from 0deg, transparent 0deg, transparent 300deg, rgba(0, 240, 255, 0.12) 360deg);
+            background: conic-gradient(from 0deg, transparent 0deg, transparent 300deg, rgba(34, 211, 238, 0.12) 360deg);
             animation: rotate 7s linear infinite;
             pointer-events: none;
         }
@@ -81,13 +67,13 @@
 
         .m4t-stage {
             background:
-                radial-gradient(ellipse at 50% 60%, rgba(0, 240, 255, 0.14), transparent 62%),
+                radial-gradient(ellipse at 50% 60%, rgba(34, 211, 238, 0.14), transparent 62%),
                 linear-gradient(to bottom, #0F172A, #080C14);
         }
         .m4t-img { background: #0F172A; }
 
         a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
-            outline: 2px solid #00F0FF;
+            outline: 2px solid #22D3EE;
             outline-offset: 2px;
         }
 
@@ -104,11 +90,11 @@
     <header class="fixed top-0 left-0 right-0 z-40" id="navbar">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
             <div class="glass-panel rounded-2xl px-5 py-3 flex items-center justify-between shadow-2xl">
-                <a href="#" class="flex items-center gap-3 group" aria-label="HBAerial home">
+                <a href="#" class="flex items-center gap-3 group" aria-label="HB Aerial home">
                     <img src="/images/hba-logo.webp" alt="HB Aerial logo" width="40" height="40" class="w-10 h-10 rounded-full shadow-lg shadow-hb-cyan/20 group-hover:scale-105 transition-transform">
                     <div>
-                        <span class="text-2xl font-black tracking-wide text-white">HBAerial</span>
-                        <span class="block text-[10px] font-mono tracking-widest text-cyan-300 uppercase">Aerial Solutions & Analytics</span>
+                        <span class="text-2xl font-black tracking-wide text-white">HB Aerial</span>
+                        <span class="block text-xs font-medium tracking-wide text-slate-300">Aerial, FPV & Ground Imaging</span>
                     </div>
                 </a>
 
@@ -116,6 +102,7 @@
                     <a href="#services" class="hover:text-hb-cyan transition-colors">Services</a>
                     <a href="#showcase" class="hover:text-hb-cyan transition-colors">Sensor Demo</a>
                     <a href="#fleet" class="hover:text-hb-cyan transition-colors">Our Drone</a>
+                    <a href="#about" class="hover:text-hb-cyan transition-colors">About</a>
                     <a href="#compliance" class="hover:text-hb-cyan transition-colors">Safety</a>
                 </nav>
 
@@ -135,6 +122,7 @@
             <a href="#services" class="mobile-nav-link text-slate-200 hover:text-hb-cyan text-base py-2">Services</a>
             <a href="#showcase" class="mobile-nav-link text-slate-200 hover:text-hb-cyan text-base py-2">Sensor Demo</a>
             <a href="#fleet" class="mobile-nav-link text-slate-200 hover:text-hb-cyan text-base py-2">Our Drone</a>
+            <a href="#about" class="mobile-nav-link text-slate-200 hover:text-hb-cyan text-base py-2">About</a>
             <a href="#compliance" class="mobile-nav-link text-slate-200 hover:text-hb-cyan text-base py-2">Safety</a>
             <div class="pt-2 flex flex-col gap-3">
                 <a href="#quote" class="mobile-nav-link text-center bg-hb-cyan text-black font-bold py-2.5 rounded-xl">Request a Quote</a>
@@ -144,7 +132,7 @@
 
     <main>
     <!-- Hero -->
-    <section class="relative pt-32 pb-20 md:pt-44 md:pb-28 overflow-hidden">
+    <section class="relative pt-32 pb-12 md:pt-44 md:pb-16 overflow-hidden">
         <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-hb-cyan/10 rounded-full blur-[140px] pointer-events-none"></div>
         <div class="absolute top-1/3 right-10 w-[400px] h-[400px] bg-hb-blue/15 rounded-full blur-[120px] pointer-events-none"></div>
 
@@ -152,9 +140,9 @@
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
 
                 <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
-                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full glass-panel border-hb-cyan/30 text-xs font-mono text-hb-cyan">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full glass-panel border-hb-cyan/30 text-sm font-medium text-hb-cyan">
                         <span class="w-2 h-2 rounded-full bg-hb-cyan animate-pulse"></span>
-                        Spatial intelligence and cinematography, flown on the DJI Matrice 4T
+                        Veteran-owned &middot; FAA Part 107 &middot; Based in Atlanta, GA
                     </div>
 
                     <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.1]">
@@ -162,7 +150,7 @@
                     </h1>
 
                     <p class="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-light">
-                        Radiometric thermal diagnostics, survey-grade site mapping, cinematic indoor FPV fly-throughs, and interior and exterior ground imaging and assessment from HBAerial.
+                        Radiometric thermal diagnostics, survey-grade site mapping, cinematic indoor FPV fly-throughs, and interior and exterior ground imaging and assessment from HB Aerial.
                     </p>
 
                     <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
@@ -186,8 +174,8 @@
                             <div class="text-xs text-slate-400">Survey-Grade Mapping</div>
                         </div>
                         <div>
-                            <div class="text-xl font-extrabold font-mono text-hb-cyan">100% Off-Grid</div>
-                            <div class="text-xs text-slate-400">Live Stream & Uplink</div>
+                            <div class="text-xl font-extrabold font-mono text-hb-cyan">525+ Flights</div>
+                            <div class="text-xs text-slate-400">Airdata-Verified Record</div>
                         </div>
                         <div>
                             <div class="text-xl font-extrabold font-mono text-hb-cyan">$1M Insured</div>
@@ -202,8 +190,8 @@
 
                         <div class="flex items-center justify-between pb-3 border-b border-slate-800 mb-4 text-xs font-mono text-slate-400">
                             <div class="flex items-center gap-2">
-                                <span class="w-2.5 h-2.5 rounded-full bg-hb-emerald animate-ping"></span>
-                                <span class="text-hb-emerald font-bold">HBAERIAL TELEMETRY</span>
+                                <span class="w-2.5 h-2.5 rounded-full bg-hb-cyan animate-ping"></span>
+                                <span class="text-hb-cyan font-bold">HB AERIAL TELEMETRY</span>
                             </div>
                             <div>BAT: 96% | 22 SAT</div>
                             <div class="text-hb-cyan">RTK FIXED</div>
@@ -214,12 +202,12 @@
                             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-slate-950/30 pointer-events-none"></div>
 
                             <div class="absolute inset-0 pointer-events-none p-3.5 flex flex-col justify-between">
-                                <div class="flex justify-between items-start text-[10px] font-mono text-hb-cyan">
+                                <div class="flex justify-between items-start text-xs font-mono text-hb-cyan">
                                     <div class="border-l-2 border-t-2 border-hb-cyan p-1 bg-slate-950/40">ALT: 400 ft AGL</div>
                                     <div class="border-r-2 border-t-2 border-hb-cyan p-1 bg-slate-950/40">SPD: 28.6 mph</div>
                                 </div>
-                                <div class="flex justify-between items-end text-[10px] font-mono text-hb-cyan">
-                                    <div class="border-l-2 border-b-2 border-hb-cyan p-1 bg-slate-950/40">GRID: 34.0522° N, 118.2437° W</div>
+                                <div class="flex justify-between items-end text-xs font-mono text-hb-cyan">
+                                    <div class="border-l-2 border-b-2 border-hb-cyan p-1 bg-slate-950/40">GRID: 33.7490° N, 84.3880° W</div>
                                     <div class="border-r-2 border-b-2 border-hb-cyan p-1 bg-slate-950/40">SENSOR: Radiometric IR</div>
                                 </div>
                             </div>
@@ -227,16 +215,16 @@
 
                         <div class="mt-4 grid grid-cols-3 gap-2 text-center text-xs font-mono">
                             <div class="bg-slate-900/90 p-2 rounded-xl border border-slate-800">
-                                <span class="text-slate-400 block text-[10px]">PLATFORM</span>
+                                <span class="text-slate-400 block text-xs">PLATFORM</span>
                                 <span class="text-white font-bold">DJI Matrice 4T</span>
                             </div>
                             <div class="bg-slate-900/90 p-2 rounded-xl border border-slate-800">
-                                <span class="text-slate-400 block text-[10px]">ACCURACY</span>
+                                <span class="text-slate-400 block text-xs">ACCURACY</span>
                                 <span class="text-hb-cyan font-bold">± 0.3 in GCP</span>
                             </div>
                             <div class="bg-slate-900/90 p-2 rounded-xl border border-slate-800">
-                                <span class="text-slate-400 block text-[10px]">UPLINK</span>
-                                <span class="text-hb-emerald font-bold">Starlink Direct</span>
+                                <span class="text-slate-400 block text-xs">BASE</span>
+                                <span class="text-hb-amber font-bold">Atlanta, GA</span>
                             </div>
                         </div>
                     </div>
@@ -247,15 +235,15 @@
     </section>
 
     <!-- Services -->
-    <section id="services" class="py-24 relative">
+    <section id="services" class="py-20 relative">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
             <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
                 <div class="inline-block px-3 py-1 rounded-full glass-panel border-hb-cyan/30 text-xs font-mono text-hb-cyan uppercase">
-                    HBAerial Capabilities
+                    HB Aerial Capabilities
                 </div>
                 <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Commercial & Enterprise Services</h2>
-                <p class="text-slate-400 text-base">Built for civil infrastructure, commercial development, media production, and critical remote response.</p>
+                <p class="text-slate-400 text-base">Built for civil infrastructure, commercial development, property assessment, and media production.</p>
             </div>
 
             <div class="flex justify-center mb-12">
@@ -289,8 +277,8 @@
                         Interactive Sensor View
                     </div>
                     <h2 class="text-3xl font-extrabold text-white">Multi-Sensor Telemetry Preview</h2>
-                    <p class="text-slate-400 text-sm leading-relaxed">
-                        HBAerial pairs the Matrice 4T&rsquo;s wide, zoom, and thermal cameras with specialized platforms for indoor and cinematic work. Pick a mode to preview the kind of output you will receive.
+                    <p class="text-slate-300 text-base leading-relaxed">
+                        HB Aerial pairs the Matrice 4T&rsquo;s wide, zoom, and thermal cameras with a DJI Avata 360 FPV drone and Sony A7 IV and Insta360 ground cameras. Pick a mode to preview the kind of output you will receive.
                     </p>
 
                     <div class="space-y-3 pt-2" id="sensorButtons"></div>
@@ -304,7 +292,7 @@
                                  src="/images/thermal-view.jpg"
                                  alt="Radiometric thermal drone map of a solar farm showing panel heat signatures"
                                  class="w-full h-full object-cover transition-all duration-500"
-                                 onerror="this.onerror=null;this.src='https://placehold.co/800x500/0F172A/00F0FF?text=HBAerial+Sensor+Stream'">
+                                 onerror="this.onerror=null;this.src='https://placehold.co/800x500/0F172A/00F0FF?text=HB+Aerial+Sensor+Stream'">
 
                             <div class="absolute top-4 left-4 glass-panel px-3 py-1.5 rounded-lg text-xs font-mono text-white flex items-center gap-2">
                                 <span class="w-2 h-2 rounded-full bg-hb-cyan animate-pulse"></span>
@@ -315,7 +303,7 @@
                                 <span id="sensorMetric">HEAT RANGE: 64°F - 183°F</span>
                             </div>
 
-                            <div id="sensorCoordinatesBox" style="display:none" class="absolute bottom-4 left-4 hidden sm:block text-[11px] font-mono text-slate-300 glass-panel px-3 py-1.5 rounded-lg">
+                            <div id="sensorCoordinatesBox" style="display:none" class="absolute bottom-4 left-4 hidden sm:block text-xs font-mono text-slate-300 glass-panel px-3 py-1.5 rounded-lg">
                                 <span id="sensorCoordinates"></span>
                             </div>
                         </div>
@@ -324,11 +312,11 @@
                             <div class="flex items-center gap-3">
                                 <i id="sensorIcon" class="fa-solid fa-temperature-high text-hb-amber text-xl"></i>
                                 <div>
-                                    <div id="sensorTitle" class="font-bold text-white">Radiometric Thermal Telemetry</div>
-                                    <div id="sensorDesc" class="text-slate-400 text-[11px]">Detecting building envelope heat loss, electrical faults, solar cell hot spots, and search-and-rescue signatures.</div>
+                                    <div id="sensorTitle" class="font-bold text-white text-base">Radiometric Thermal Telemetry</div>
+                                    <div id="sensorDesc" class="text-slate-300 text-sm">Detecting building envelope heat loss, electrical faults, solar cell hot spots, and search-and-rescue signatures.</div>
                                 </div>
                             </div>
-                            <a href="#quote" class="px-4 py-2 rounded-lg bg-hb-cyan/20 border border-hb-cyan/40 text-hb-cyan font-mono hover:bg-hb-cyan/30 transition-colors whitespace-nowrap">
+                            <a href="#quote" class="px-4 py-2 rounded-lg bg-hb-cyan/20 border border-hb-cyan/40 text-hb-cyan font-semibold text-sm hover:bg-hb-cyan/30 transition-colors whitespace-nowrap">
                                 Request Sample Data
                             </a>
                         </div>
@@ -345,10 +333,7 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
             <div class="text-center max-w-3xl mx-auto mb-14 space-y-4">
-                <div class="inline-block px-3 py-1 rounded-full glass-panel border-hb-cyan/30 text-xs font-mono text-hb-cyan uppercase">
-                    Primary Platform
-                </div>
-                <h2 class="text-3xl sm:text-4xl font-extrabold text-white">The DJI Matrice 4T</h2>
+                                <h2 class="text-3xl sm:text-4xl font-extrabold text-white">The DJI Matrice 4T</h2>
                 <p class="text-slate-400 text-base">A compact, folding enterprise aircraft that carries four sensors, so one flight can capture visible, zoom, thermal, and range data together.</p>
             </div>
 
@@ -359,11 +344,11 @@
                         <div class="m4t-stage rounded-2xl border border-slate-800 aspect-[4/3] relative overflow-hidden">
                             <img alt="DJI Matrice 4T in flight over a town at dusk" class="m4t-img absolute inset-0 w-full h-full object-cover" style="object-position: 40% 50%;">
                         </div>
-                        <div class="pt-4 flex flex-wrap gap-2 text-xs font-mono">
+                        <div class="pt-4 flex flex-wrap gap-2 text-sm">
                             <span class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800 text-slate-200"><i class="fa-solid fa-camera text-hb-cyan mr-1.5"></i>48 MP wide</span>
                             <span class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800 text-slate-200"><i class="fa-solid fa-magnifying-glass-plus text-hb-cyan mr-1.5"></i>3× and 7× optical zoom</span>
                             <span class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800 text-slate-200"><i class="fa-solid fa-temperature-half text-hb-amber mr-1.5"></i>640 × 512 thermal</span>
-                            <span class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800 text-slate-200"><i class="fa-solid fa-ruler-combined text-hb-emerald mr-1.5"></i>Laser rangefinder</span>
+                            <span class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800 text-slate-200"><i class="fa-solid fa-ruler-combined text-hb-cyan mr-1.5"></i>Laser rangefinder</span>
                         </div>
                     </div>
                 </div>
@@ -382,14 +367,14 @@
                             <div class="flex justify-between gap-4 py-3"><dt class="text-slate-400">Hybrid zoom</dt><dd class="font-mono text-white text-right">Up to 112×</dd></div>
                             <div class="flex justify-between gap-4 py-3"><dt class="text-slate-400">Positioning</dt><dd class="font-mono text-white text-right">Integrated RTK module</dd></div>
                         </dl>
-                        <p class="text-[11px] text-slate-500 mt-4">Specifications are DJI-published figures converted to US units. Real-world range and flight time vary with wind, temperature, payload, and local regulations.</p>
+                        <p class="text-xs text-slate-400 mt-4">Specifications are DJI-published figures converted to US units. Real-world range and flight time vary with wind, temperature, payload, and local regulations.</p>
                     </div>
 
                     <div class="glass-panel rounded-2xl border border-slate-800 p-5 flex items-start gap-4">
                         <div class="w-10 h-10 shrink-0 rounded-xl bg-hb-cyan/10 border border-hb-cyan/30 text-hb-cyan flex items-center justify-center"><i class="fa-solid fa-gamepad"></i></div>
                         <div>
-                            <div class="text-sm font-bold text-white">Ground station</div>
-                            <p class="text-xs text-slate-400 leading-relaxed mt-1">Flown with the DJI RC Plus 2 Enterprise controller and DJI Pilot 2 for planned missions, repeatable routes, and live camera control. Interior and cinematic work uses HBAerial&rsquo;s separate prop-guarded FPV fleet.</p>
+                            <div class="text-base font-bold text-white">Ground station and camera kit</div>
+                            <p class="text-sm text-slate-300 leading-relaxed mt-1">Flown with the DJI RC Plus 2 Enterprise controller and DJI Pilot 2 for planned missions, repeatable routes, and live camera control. Interior and cinematic work is flown on a DJI Avata 360 FPV drone, and ground imaging is shot on a Sony A7 IV and an Insta360 camera.</p>
                         </div>
                     </div>
                 </div>
@@ -398,35 +383,65 @@
         </div>
     </section>
 
+    <!-- About -->
+    <section id="about" class="py-20 relative">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="glass-panel rounded-3xl border border-slate-800 p-8 sm:p-12 grid grid-cols-1 md:grid-cols-5 gap-10 items-center">
+                <div class="md:col-span-2 flex justify-center">
+                    <img src="/images/hba-logo.webp" alt="HB Aerial logo" width="128" height="128" class="w-40 h-40 rounded-full shadow-2xl shadow-hb-cyan/10">
+                </div>
+                <div class="md:col-span-3 space-y-5">
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Veteran-owned. FAA-certified. Based in Atlanta.</h2>
+                    <p class="text-slate-300 text-base leading-relaxed">HB Aerial, LLC is owned and flown by Jeff Robertson, an FAA Part 107 certified remote pilot with 24 years of U.S. Army service and more than 15 years as a senior systems engineer in federal and enterprise IT. Every job is planned, flown, and documented with that same discipline, and delivered in formats your team can put straight to work.</p>
+                    <p class="text-slate-300 text-base leading-relaxed">Based in Atlanta, Georgia. Have a project outside the metro area? <a href="#quote" class="text-hb-cyan underline underline-offset-4 hover:text-white">Ask about travel.</a></p>
+                    <div class="grid grid-cols-3 gap-3 pt-2">
+                        <div class="p-3 rounded-xl bg-slate-900/80 border border-slate-800 text-center">
+                            <div class="text-lg font-extrabold font-mono text-hb-amber">24 yrs</div>
+                            <div class="text-xs text-slate-400">U.S. Army service</div>
+                        </div>
+                        <div class="p-3 rounded-xl bg-slate-900/80 border border-slate-800 text-center">
+                            <div class="text-lg font-extrabold font-mono text-hb-cyan">525+</div>
+                            <div class="text-xs text-slate-400">Verified flights</div>
+                        </div>
+                        <div class="p-3 rounded-xl bg-slate-900/80 border border-slate-800 text-center">
+                            <div class="text-lg font-extrabold font-mono text-hb-cyan">Part 107</div>
+                            <div class="text-xs text-slate-400">FAA certified</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Compliance -->
     <section id="compliance" class="py-16 bg-slate-950/80 border-t border-slate-800/80">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-10">
-                <span class="text-xs font-mono text-hb-cyan tracking-widest uppercase">Compliance, Safety & Insurance</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Compliance, Safety &amp; Insurance</h2>
             </div>
 
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 text-center max-w-5xl mx-auto">
                 <div class="p-5 rounded-2xl glass-panel border-slate-800/80 flex flex-col items-center justify-center gap-2">
                     <i class="fa-solid fa-certificate text-hb-cyan text-3xl"></i>
-                    <h3 class="text-sm font-bold text-white mt-1">FAA Part 107 Certified</h3>
-                    <p class="text-slate-400 text-xs">Licensed remote pilots with twilight and LAANC airspace authorizations.</p>
+                    <h3 class="text-base font-bold text-white mt-1">FAA Part 107 Certified</h3>
+                    <p class="text-slate-300 text-sm">Licensed remote pilots with twilight and LAANC airspace authorizations.</p>
                 </div>
                 <div class="p-5 rounded-2xl glass-panel border-slate-800/80 flex flex-col items-center justify-center gap-2">
-                    <i class="fa-solid fa-shield-halved text-hb-blue text-3xl"></i>
-                    <h3 class="text-sm font-bold text-white mt-1">$1M Aviation Insurance</h3>
-                    <p class="text-slate-400 text-xs">Fully insured general aviation coverage for industrial sites.</p>
+                    <i class="fa-solid fa-shield-halved text-hb-cyan text-3xl"></i>
+                    <h3 class="text-base font-bold text-white mt-1">$1M Aviation Insurance</h3>
+                    <p class="text-slate-300 text-sm">Fully insured general aviation coverage for industrial sites.</p>
                 </div>
                 <div class="p-5 rounded-2xl glass-panel border-slate-800/80 flex flex-col items-center justify-center gap-2">
-                    <i class="fa-solid fa-life-ring text-hb-emerald text-3xl"></i>
-                    <h3 class="text-sm font-bold text-white mt-1">Search and Rescue Certified</h3>
-                    <p class="text-slate-400 text-xs">Thermal-equipped aircraft and trained pilots to support search and rescue operations.</p>
+                    <i class="fa-solid fa-life-ring text-hb-amber text-3xl"></i>
+                    <h3 class="text-base font-bold text-white mt-1">Search and Rescue Certified</h3>
+                    <p class="text-slate-300 text-sm">Thermal-equipped aircraft and trained pilots to support search and rescue operations.</p>
                 </div>
             </div>
 
             <!-- Centered Airdata Badge Container -->
             <div class="mt-10 max-w-2xl mx-auto flex flex-col items-center justify-center text-center">   
-                <p class="text-center text-xs text-slate-500 mb-3">
-                    Verified flight record from Airdata as of October 2026.
+                <p class="text-center text-sm text-slate-300 mb-3">
+                    525+ flights and 104+ flight hours on record with Airdata, as of October 2026.
                 </p>
                 <a href='https://certificates.airdata.com/wGTtEh' target="_blank" rel="noopener" class="inline-block">
                     <img alt='Airdata UAV|Drone Safety Verified Badge' src='https://certificates.airdata.com/badge?i=wGTtEh&r=zgGq&t=5&m=3&size=8&c=0' class="mx-auto block" style='width:266px;height:70px;border:0;image-rendering: optimizequality;image-rendering: smooth;'>
@@ -441,11 +456,8 @@
 
             <div class="glass-panel p-8 sm:p-12 rounded-3xl border border-hb-cyan/20 shadow-2xl relative overflow-hidden">
                 <div class="text-center max-w-xl mx-auto mb-10 space-y-3">
-                    <div class="inline-block px-3 py-1 rounded-full glass-panel border-hb-cyan/30 text-xs font-mono text-hb-cyan uppercase">
-                        Custom Pricing
-                    </div>
-                    <h2 class="text-3xl font-extrabold text-white">Request a Quote</h2>
-                    <p class="text-slate-400 text-sm">Tell us about your project. Every job is priced to its site, schedule, and deliverables, and we will email you a quote after reviewing your request.</p>
+                                        <h2 class="text-3xl font-extrabold text-white">Request a Quote</h2>
+                    <p class="text-slate-300 text-base">Tell us about your project. Every job is priced to its site, schedule, and deliverables, and we will email you a quote after reviewing your request. Prefer email? Write to <a href="mailto:jrobertson@hbaerial.com" class="text-hb-cyan underline underline-offset-4 hover:text-white">jrobertson@hbaerial.com</a>.</p>
                 </div>
 
                 <form id="quoteForm" onsubmit="handleQuoteSubmit(event)" class="space-y-6" novalidate>
@@ -457,29 +469,29 @@
 
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
                         <div>
-                            <label for="qName" class="block text-xs font-mono text-slate-300 uppercase mb-2">Full name *</label>
+                            <label for="qName" class="block text-sm font-medium text-slate-200 mb-2">Full name *</label>
                             <input id="qName" name="name" type="text" required autocomplete="name" placeholder="Jane Doe" class="w-full bg-slate-900 border border-slate-700 text-white rounded-xl px-4 py-3 text-sm focus:border-hb-cyan focus:outline-none">
                         </div>
                         <div>
-                            <label for="qCompany" class="block text-xs font-mono text-slate-300 uppercase mb-2">Company or organization</label>
+                            <label for="qCompany" class="block text-sm font-medium text-slate-200 mb-2">Company or organization</label>
                             <input id="qCompany" name="company" type="text" autocomplete="organization" placeholder="Acme Construction" class="w-full bg-slate-900 border border-slate-700 text-white rounded-xl px-4 py-3 text-sm focus:border-hb-cyan focus:outline-none">
                         </div>
                     </div>
 
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
                         <div>
-                            <label for="qEmail" class="block text-xs font-mono text-slate-300 uppercase mb-2">Email *</label>
+                            <label for="qEmail" class="block text-sm font-medium text-slate-200 mb-2">Email *</label>
                             <input id="qEmail" name="email" type="email" required autocomplete="email" placeholder="jane@company.com" class="w-full bg-slate-900 border border-slate-700 text-white rounded-xl px-4 py-3 text-sm focus:border-hb-cyan focus:outline-none">
                         </div>
                         <div>
-                            <label for="qPhone" class="block text-xs font-mono text-slate-300 uppercase mb-2">Phone</label>
+                            <label for="qPhone" class="block text-sm font-medium text-slate-200 mb-2">Phone</label>
                             <input id="qPhone" name="phone" type="tel" autocomplete="tel" placeholder="(555) 555-0123" class="w-full bg-slate-900 border border-slate-700 text-white rounded-xl px-4 py-3 text-sm focus:border-hb-cyan focus:outline-none">
                         </div>
                     </div>
 
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
                         <div>
-                            <label for="qService" class="block text-xs font-mono text-slate-300 uppercase mb-2">Service *</label>
+                            <label for="qService" class="block text-sm font-medium text-slate-200 mb-2">Service *</label>
                             <select id="qService" name="service" required class="w-full bg-slate-900 border border-slate-700 text-white rounded-xl px-4 py-3 text-sm focus:border-hb-cyan focus:outline-none">
                                 <option value="" disabled selected>Select a service</option>
                                 <option>Thermal Building & Utility Inspections</option>
@@ -489,42 +501,40 @@
                                 <option>Commercial Real Estate Marketing</option>
                                 <option>Corporate & Event Video Production</option>
                                 <option>Ground Imaging & Assessment</option>
-                                <option>Off-Grid Live Streaming</option>
-                                <option>Rapid On-Site Data Transfer</option>
                                 <option>Not sure yet</option>
                             </select>
                         </div>
                         <div>
-                            <label for="qAcres" class="block text-xs font-mono text-slate-300 uppercase mb-2">Approximate project size (acres)</label>
+                            <label for="qAcres" class="block text-sm font-medium text-slate-200 mb-2">Approximate project size (acres)</label>
                             <input id="qAcres" name="acres" type="number" min="0" step="any" inputmode="decimal" placeholder="e.g. 25" class="w-full bg-slate-900 border border-slate-700 text-white rounded-xl px-4 py-3 text-sm focus:border-hb-cyan focus:outline-none">
                         </div>
                     </div>
 
                     <div>
-                        <label for="qLocation" class="block text-xs font-mono text-slate-300 uppercase mb-2">Project location *</label>
+                        <label for="qLocation" class="block text-sm font-medium text-slate-200 mb-2">Project location *</label>
                         <input id="qLocation" name="location" type="text" required placeholder="City, state, or site address" class="w-full bg-slate-900 border border-slate-700 text-white rounded-xl px-4 py-3 text-sm focus:border-hb-cyan focus:outline-none">
                     </div>
 
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
                         <fieldset>
-                            <legend class="block text-xs font-mono text-slate-300 uppercase mb-2">Flight frequency</legend>
+                            <legend class="block text-sm font-medium text-slate-200 mb-2">Flight frequency</legend>
                             <div class="grid grid-cols-3 gap-2">
                                 <label class="cursor-pointer">
                                     <input type="radio" name="frequency" value="One-time" checked class="peer sr-only">
-                                    <div class="p-3 text-center rounded-xl glass-panel border border-slate-800 text-xs font-semibold peer-checked:border-hb-cyan peer-checked:bg-hb-cyan/10 peer-checked:text-hb-cyan peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-hb-cyan text-slate-300">One-time</div>
+                                    <div class="p-3 text-center rounded-xl glass-panel border border-slate-800 text-sm font-semibold peer-checked:border-hb-cyan peer-checked:bg-hb-cyan/10 peer-checked:text-hb-cyan peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-hb-cyan text-slate-300">One-time</div>
                                 </label>
                                 <label class="cursor-pointer">
                                     <input type="radio" name="frequency" value="Monthly" class="peer sr-only">
-                                    <div class="p-3 text-center rounded-xl glass-panel border border-slate-800 text-xs font-semibold peer-checked:border-hb-cyan peer-checked:bg-hb-cyan/10 peer-checked:text-hb-cyan peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-hb-cyan text-slate-300">Monthly</div>
+                                    <div class="p-3 text-center rounded-xl glass-panel border border-slate-800 text-sm font-semibold peer-checked:border-hb-cyan peer-checked:bg-hb-cyan/10 peer-checked:text-hb-cyan peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-hb-cyan text-slate-300">Monthly</div>
                                 </label>
                                 <label class="cursor-pointer">
                                     <input type="radio" name="frequency" value="Weekly" class="peer sr-only">
-                                    <div class="p-3 text-center rounded-xl glass-panel border border-slate-800 text-xs font-semibold peer-checked:border-hb-cyan peer-checked:bg-hb-cyan/10 peer-checked:text-hb-cyan peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-hb-cyan text-slate-300">Weekly</div>
+                                    <div class="p-3 text-center rounded-xl glass-panel border border-slate-800 text-sm font-semibold peer-checked:border-hb-cyan peer-checked:bg-hb-cyan/10 peer-checked:text-hb-cyan peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-hb-cyan text-slate-300">Weekly</div>
                                 </label>
                             </div>
                         </fieldset>
                         <div>
-                            <label for="qTimeline" class="block text-xs font-mono text-slate-300 uppercase mb-2">When do you need it?</label>
+                            <label for="qTimeline" class="block text-sm font-medium text-slate-200 mb-2">When do you need it?</label>
                             <select id="qTimeline" name="timeline" class="w-full bg-slate-900 border border-slate-700 text-white rounded-xl px-4 py-3 text-sm focus:border-hb-cyan focus:outline-none">
                                 <option>As soon as possible</option>
                                 <option>Within 2 weeks</option>
@@ -535,13 +545,13 @@
                     </div>
 
                     <fieldset>
-                        <legend class="block text-xs font-mono text-slate-300 uppercase mb-2">Add-ons</legend>
+                        <legend class="block text-sm font-medium text-slate-200 mb-2">Add-ons</legend>
                         <div class="space-y-2">
-                            <label class="flex items-center gap-3 p-2.5 rounded-xl bg-slate-900/60 border border-slate-800 cursor-pointer text-xs text-slate-300 hover:border-slate-700">
+                            <label class="flex items-center gap-3 p-2.5 rounded-xl bg-slate-900/60 border border-slate-800 cursor-pointer text-sm text-slate-300 hover:border-slate-700">
                                 <input type="checkbox" name="addons" value="Survey-grade RTK ground control points" class="accent-hb-cyan w-4 h-4 rounded">
                                 <span>Survey-grade RTK ground control points</span>
                             </label>
-                            <label class="flex items-center gap-3 p-2.5 rounded-xl bg-slate-900/60 border border-slate-800 cursor-pointer text-xs text-slate-300 hover:border-slate-700">
+                            <label class="flex items-center gap-3 p-2.5 rounded-xl bg-slate-900/60 border border-slate-800 cursor-pointer text-sm text-slate-300 hover:border-slate-700">
                                 <input type="checkbox" name="addons" value="24-hour rush processing and cloud delivery" class="accent-hb-cyan w-4 h-4 rounded">
                                 <span>24-hour rush processing and cloud delivery</span>
                             </label>
@@ -549,7 +559,7 @@
                     </fieldset>
 
                     <div>
-                        <label for="qNotes" class="block text-xs font-mono text-slate-300 uppercase mb-2">Scope and notes</label>
+                        <label for="qNotes" class="block text-sm font-medium text-slate-200 mb-2">Scope and notes</label>
                         <textarea id="qNotes" name="notes" rows="4" placeholder="Airspace constraints, deliverables (.LAS, .DXF, 4K video), site access, anything else we should know..." class="w-full bg-slate-900 border border-slate-700 text-white rounded-xl px-4 py-3 text-sm focus:border-hb-cyan focus:outline-none"></textarea>
                     </div>
 
@@ -558,7 +568,7 @@
                     <button id="quoteSubmit" type="submit" class="w-full py-4 rounded-xl bg-gradient-to-r from-hb-cyan to-hb-blue text-slate-950 font-extrabold text-base hover:opacity-90 transition-all shadow-lg shadow-hb-cyan/20">
                         Request my quote
                     </button>
-                    <p class="text-[11px] text-slate-500 text-center">Quotes are subject to FAA airspace authorization (LAANC) for your site. We use your details only to respond to this request.</p>
+                    <p class="text-xs text-slate-400 text-center">Quotes are subject to FAA airspace authorization (LAANC) for your site. We use your details only to respond to this request.</p>
                 </form>
 
                 <div id="quoteSuccess" class="hidden absolute inset-0 glass-panel bg-slate-950/95 flex flex-col items-center justify-center text-center p-8 z-20 space-y-4" role="status">
@@ -567,7 +577,7 @@
                     </div>
                     <h3 id="quoteSuccessTitle" class="text-2xl font-bold text-white">Request sent</h3>
                     <p id="quoteSuccessText" class="text-slate-300 text-sm max-w-md"></p>
-                    <button onclick="resetQuoteForm()" class="px-6 py-2.5 rounded-xl border border-hb-cyan/40 text-hb-cyan text-xs font-mono hover:bg-hb-cyan/10">
+                    <button onclick="resetQuoteForm()" class="px-6 py-2.5 rounded-xl border border-hb-cyan/40 text-hb-cyan text-sm font-semibold hover:bg-hb-cyan/10">
                         Send another request
                     </button>
                 </div>
@@ -580,17 +590,19 @@
     <!-- Footer -->
     <footer class="bg-slate-950 border-t border-slate-800 py-12">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
-            <div class="flex items-center gap-3">
-                <div class="w-8 h-8 rounded-lg bg-hb-cyan flex items-center justify-center text-black">
-                    <i class="fa-solid fa-plane-up"></i>
+            <div class="flex flex-col sm:flex-row items-center gap-3 text-center sm:text-left">
+                <img src="/images/hba-logo.webp" alt="HB Aerial logo" width="40" height="40" class="w-10 h-10 rounded-full">
+                <div>
+                    <div class="text-lg font-black text-white">HB Aerial, LLC</div>
+                    <div class="text-sm text-slate-400">Atlanta, GA &middot; <a href="mailto:jrobertson@hbaerial.com" class="hover:text-hb-cyan">jrobertson@hbaerial.com</a></div>
+                    <div class="text-xs text-slate-400">&copy; 2026 HB Aerial, LLC. All rights reserved.</div>
                 </div>
-                <span class="text-lg font-black text-white">HBAerial</span>
-                <span class="text-xs font-mono text-slate-500">&copy; 2026 HBAerial Solutions Inc. All rights reserved.</span>
             </div>
 
-            <div class="flex items-center gap-6 text-xs text-slate-400 font-mono">
+            <div class="flex flex-wrap justify-center items-center gap-6 text-sm text-slate-300">
                 <a href="#services" class="hover:text-hb-cyan transition-colors">Services</a>
                 <a href="#fleet" class="hover:text-hb-cyan transition-colors">Our Drone</a>
+                <a href="#about" class="hover:text-hb-cyan transition-colors">About</a>
                 <a href="#compliance" class="hover:text-hb-cyan transition-colors">Safety</a>
                 <a href="#quote" class="hover:text-hb-cyan transition-colors">Contact</a>
             </div>
@@ -615,12 +627,12 @@
 
             <div class="p-4 rounded-xl bg-slate-900 border border-slate-800 space-y-2">
                 <div class="text-xs font-mono text-hb-cyan">STANDARD DELIVERABLES</div>
-                <ul id="modalDeliverables" class="text-xs text-slate-300 space-y-1.5 list-disc list-inside font-mono"></ul>
+                <ul id="modalDeliverables" class="text-sm text-slate-300 space-y-1.5 list-disc list-inside"></ul>
             </div>
 
             <div class="flex justify-end gap-3 pt-2">
-                <button onclick="closeModal()" class="px-5 py-2.5 rounded-xl border border-slate-700 text-slate-300 text-xs font-mono">Close</button>
-                <a id="modalBook" href="#quote" onclick="closeModal()" class="px-5 py-2.5 rounded-xl bg-hb-cyan text-black font-bold text-xs">Request a quote</a>
+                <button onclick="closeModal()" class="px-5 py-2.5 rounded-xl border border-slate-700 text-slate-300 text-sm">Close</button>
+                <a id="modalBook" href="#quote" onclick="closeModal()" class="px-5 py-2.5 rounded-xl bg-hb-cyan text-black font-bold text-sm">Request a quote</a>
             </div>
         </div>
     </div>
@@ -634,7 +646,7 @@
         const services = {
             enterprise: [
                 {
-                    icon: "fa-temperature-arrow-up", box: "bg-amber-500/10 border-amber-500/30 text-hb-amber",
+                    icon: "fa-temperature-arrow-up", box: "bg-hb-amber/10 border-hb-amber/30 text-hb-amber",
                     title: "Thermal Building & Utility Inspections",
                     desc: "High-resolution radiometric thermal scans for commercial roofs, solar farms, electrical utilities, building envelope diagnostics, and emergency search and rescue.",
                     bullets: ["Radiometric Thermal Imaging (640 × 512)", "Solar Cell Hotspot & Fault Detection", "Roof Moisture Ingress & SAR Missions"],
@@ -650,7 +662,7 @@
                     modal: ["GeoTIFF orthomosaic map", "3D point-cloud datasets (.LAS / .XYZ)", "Stockpile and cut/fill volume analytics (cubic yards)", "CAD / GIS-ready vector layers (.DXF / .SHP)"]
                 },
                 {
-                    icon: "fa-chart-line", box: "bg-hb-blue/10 border-hb-blue/30 text-hb-blue",
+                    icon: "fa-chart-line", box: "bg-hb-cyan/10 border-hb-cyan/30 text-hb-cyan",
                     title: "Construction Progress Tracking",
                     desc: "Automated, recurring aerial survey flights to monitor job site timelines, safety compliance, contractor updates, and earthwork milestones over time.",
                     bullets: ["Repeatable Automated Flight Paths", "Time-Lapse 4K Site Evolution", "Stakeholder Cloud Portal Reports"],
@@ -660,15 +672,15 @@
             ],
             media: [
                 {
-                    icon: "fa-vr-cardboard", box: "bg-purple-500/10 border-purple-500/30 text-hb-purple",
+                    icon: "fa-vr-cardboard", box: "bg-hb-cyan/10 border-hb-cyan/30 text-hb-cyan",
                     title: "Indoor & Outdoor FPV Fly-Throughs",
                     desc: "Continuous interior and exterior aerial video tours for commercial properties, manufacturing facilities, car dealerships, and sports venues.",
-                    bullets: ["Prop-Guarded CineWhoop Fleet", "4K 60 FPS High Frame-Rate Cinema", "Single-Take One-Shot Tours"],
-                    tag: "CineWhoop / FPV",
-                    modal: ["Single-take 4K 60 FPS CineWhoop video tour", "Custom speed-ramped commercial cut", "Licensed background audio integration", "Social media multi-format exports (16:9 / 9:16)"]
+                    bullets: ["DJI Avata 360 Ducted FPV Drone", "8K/60 360° Video Capture", "Single-Take One-Shot Tours"],
+                    tag: "Avata 360 / FPV",
+                    modal: ["Single-take 8K 360° FPV video tour", "Custom speed-ramped commercial cut", "Licensed background audio integration", "Social media multi-format exports (16:9 / 9:16)"]
                 },
                 {
-                    icon: "fa-building-circle-check", box: "bg-emerald-500/10 border-emerald-500/30 text-hb-emerald",
+                    icon: "fa-building-circle-check", box: "bg-hb-amber/10 border-hb-amber/30 text-hb-amber",
                     title: "Commercial Real Estate Marketing",
                     desc: "End-to-end aerial photography, high-dynamic-range interior video, and interactive 360° virtual walkthroughs for listings and property marketing.",
                     bullets: ["High-Resolution Aerial Photography", "Interactive 360° Panoramic Tours", "MLS & Web-Ready Branding Assets"],
@@ -676,7 +688,7 @@
                     modal: ["4K HDR aerial stills with property boundaries", "Interactive 360° cloud virtual tour link", "60-second promotional video cut", "MLS-compliant unbranded file bundles"]
                 },
                 {
-                    icon: "fa-film", box: "bg-pink-500/10 border-pink-500/30 text-pink-400",
+                    icon: "fa-film", box: "bg-hb-cyan/10 border-hb-cyan/30 text-hb-cyan",
                     title: "Corporate & Event Video Production",
                     desc: "Cinema-grade ground videography, multi-mic wireless audio, synchronized aerial angles, and polished brand media for live events and brand stories.",
                     bullets: ["Ground & Aerial Dual Operator Setup", "Professional Wireless Audio Recording", "Color Grading & Editing Packages"],
@@ -684,7 +696,7 @@
                     modal: ["Dual-operator ground and aerial filming", "Isolated multi-track wireless audio stems", "Color-graded 4K master video file", "Brand motion graphic intro and outro"]
                 },
                 {
-                    icon: "fa-camera-retro", box: "bg-amber-500/10 border-amber-500/30 text-hb-amber",
+                    icon: "fa-camera-retro", box: "bg-hb-amber/10 border-hb-amber/30 text-hb-amber",
                     title: "Ground Imaging & Assessment",
                     desc: "Ground-level photos, video, and 360° capture to document and assess building interiors and exteriors, shot on a Sony A7 IV full-frame camera and an Insta360 360° camera.",
                     bullets: ["Sony A7 IV Full-Frame Photo & 4K Video", "Insta360 360° Interior & Exterior Capture", "Site & Condition Assessment Documentation"],
@@ -707,15 +719,15 @@
                                 <i class="fa-solid ${s.icon}"></i>
                             </div>
                             <h3 class="text-xl font-bold text-white group-hover:text-hb-cyan transition-colors">${s.title.replace(/&/g, '&amp;')}</h3>
-                            <p class="text-slate-400 text-sm leading-relaxed">${s.desc}</p>
-                            <ul class="text-xs text-slate-300 space-y-2 font-mono">
+                            <p class="text-slate-300 text-base leading-relaxed">${s.desc}</p>
+                            <ul class="text-sm text-slate-300 space-y-2">
                                 ${s.bullets.map(b => `<li class="flex items-center gap-2"><i class="fa-solid fa-check text-hb-cyan"></i> ${b}</li>`).join('')}
                             </ul>
                         </div>
                         <div class="pt-6 border-t border-slate-800/80 mt-6 flex justify-between items-center">
                             <span class="text-xs font-mono text-hb-cyan">${s.tag}</span>
-                            <button data-service="${s.title.replace(/"/g, '&quot;')}" class="detail-btn text-xs font-semibold text-slate-300 hover:text-white flex items-center gap-1">
-                                Details <i class="fa-solid fa-chevron-right text-[10px]"></i>
+                            <button data-service="${s.title.replace(/"/g, '&quot;')}" class="detail-btn text-sm font-semibold text-slate-300 hover:text-white flex items-center gap-1">
+                                Details <i class="fa-solid fa-chevron-right text-xs"></i>
                             </button>
                         </div>
                     </div>`).join('');
@@ -740,7 +752,7 @@
             const s = serviceByTitle[title];
             lastFocus = document.activeElement;
             document.getElementById('modalTitle').innerText = title;
-            document.getElementById('modalDescription').innerText = s ? s.desc : "Full enterprise aerial deployment with certified HBAerial remote pilots.";
+            document.getElementById('modalDescription').innerText = s ? s.desc : "Full enterprise aerial deployment with certified HB Aerial remote pilots.";
             const list = document.getElementById('modalDeliverables');
             list.innerHTML = "";
             (s ? s.modal : ["4K sensor data", "Full GIS reports"]).forEach(item => {
@@ -791,19 +803,19 @@
                 desc: "Volume analysis, topographic contours, and CAD/GIS spatial mapping delivered in feet and cubic yards."
             },
             fpv: {
-                label: "FPV Continuous Flight Stream", sub: "Low-Latency Interior Fly-Through",
-                icon: "fa-bolt text-hb-purple", btnIcon: "fa-bolt text-hb-purple",
+                label: "FPV Continuous Flight Stream", sub: "360° Interior & Exterior Fly-Through",
+                icon: "fa-bolt text-hb-cyan", btnIcon: "fa-bolt text-hb-cyan",
                 img: "/images/fpv-avata360.jpg",
                 alt: "DJI Avata 360 360° FPV drone in flight",
                 tag: "MODE: FPV FLY-THROUGH STREAM",
-                metric: "60 FPS @ 4K",
+                metric: "8K/60 · 360°",
                 coords: "SPEED: 41 mph",
-                title: "Low-Latency FPV CineWhoop Stream",
-                desc: "Seamless single-take cinematic walkthroughs inside commercial facilities and venues."
+                title: "Immersive 360° FPV Flight Stream",
+                desc: "Single-take 360° FPV walkthroughs of facilities, venues, and properties, flown on the DJI Avata 360."
             },
             media: {
                 label: "4K HDR Commercial Media", sub: "Cinema-Quality Capture",
-                icon: "fa-camera text-hb-emerald", btnIcon: "fa-camera text-hb-emerald",
+                icon: "fa-camera text-hb-cyan", btnIcon: "fa-camera text-hb-cyan",
                 img: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=80",
                 tag: "MODE: 4K HDR COMMERCIAL",
                 metric: "RES: 4K, 10-bit",
@@ -826,7 +838,7 @@
                             <div class="text-xs text-slate-400">${d.sub}</div>
                         </div>
                     </div>
-                    <span class="text-xs font-mono ${i === 0 ? 'text-hb-cyan' : 'text-slate-500'}">${i === 0 ? 'ACTIVE' : 'SELECT'}</span>
+                    <span class="text-xs font-mono ${i === 0 ? 'text-hb-cyan' : 'text-slate-400'}">${i === 0 ? 'ACTIVE' : 'SELECT'}</span>
                 </button>`).join('');
         }
 
@@ -846,7 +858,7 @@
                 btn.className = BTN_IDLE;
                 const s = btn.querySelector('span');
                 s.innerText = "SELECT";
-                s.className = "text-xs font-mono text-slate-500";
+                s.className = "text-xs font-mono text-slate-400";
             });
             const active = document.getElementById(`sensor-${mode}`);
             active.className = BTN_ACTIVE;
