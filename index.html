@@ -323,8 +323,8 @@
                                 <span id="sensorMetric">HEAT RANGE: 64°F - 183°F</span>
                             </div>
 
-                            <div class="absolute bottom-4 left-4 hidden sm:block text-[11px] font-mono text-slate-300 glass-panel px-3 py-1.5 rounded-lg">
-                                <span id="sensorCoordinates">GPS: 34.0522° N | 118.2437° W</span>
+                            <div id="sensorCoordinatesBox" style="display:none" class="absolute bottom-4 left-4 hidden sm:block text-[11px] font-mono text-slate-300 glass-panel px-3 py-1.5 rounded-lg">
+                                <span id="sensorCoordinates"></span>
                             </div>
                         </div>
 
@@ -793,7 +793,7 @@
                 alt: "Radiometric thermal drone map of a solar farm showing panel heat signatures",
                 tag: "MODE: RADIOMETRIC THERMAL",
                 metric: "HEAT RANGE: 64°F - 183°F",
-                coords: "GPS: 34.0522° N | 118.2437° W",
+                coords: "",
                 title: "Radiometric Thermal Telemetry",
                 desc: "Detecting building envelope heat loss, electrical faults, solar cell hot spots, and search-and-rescue signatures."
             },
@@ -853,6 +853,7 @@
             document.getElementById('sensorTag').innerText = d.tag;
             document.getElementById('sensorMetric').innerText = d.metric;
             document.getElementById('sensorCoordinates').innerText = d.coords;
+            document.getElementById('sensorCoordinatesBox').style.display = d.coords ? '' : 'none';
             document.getElementById('sensorIcon').className = `fa-solid ${d.icon} text-xl`;
             document.getElementById('sensorTitle').innerText = d.title;
             document.getElementById('sensorDesc').innerText = d.desc;
