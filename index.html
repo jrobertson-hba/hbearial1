@@ -309,8 +309,8 @@
 
                         <div class="relative aspect-[16/10] bg-slate-950 rounded-2xl overflow-hidden border border-slate-800">
                             <img id="sensorDisplayImage"
-                                 src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=1000&q=80"
-                                 alt="Sensor mode preview"
+                                 src="/images/thermal-view.jpg"
+                                 alt="Radiometric thermal drone map of a solar farm showing panel heat signatures"
                                  class="w-full h-full object-cover transition-all duration-500"
                                  onerror="this.onerror=null;this.src='https://placehold.co/800x500/0F172A/00F0FF?text=HBAerial+Sensor+Stream'">
 
@@ -789,7 +789,8 @@
             thermal: {
                 label: "Radiometric Thermal View", sub: "Isotherm Telemetry",
                 icon: "fa-temperature-high text-hb-amber", btnIcon: "fa-temperature-full text-hb-amber",
-                img: "https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=1000&q=80",
+                img: "/images/thermal-view.jpg",
+                alt: "Radiometric thermal drone map of a solar farm showing panel heat signatures",
                 tag: "MODE: RADIOMETRIC THERMAL",
                 metric: "HEAT RANGE: 64°F - 183°F",
                 coords: "GPS: 34.0522° N | 118.2437° W",
@@ -848,6 +849,7 @@
         function updateSensorMode(mode) {
             const d = sensorDataMap[mode];
             document.getElementById('sensorDisplayImage').src = d.img;
+            document.getElementById('sensorDisplayImage').alt = d.alt || d.title;
             document.getElementById('sensorTag').innerText = d.tag;
             document.getElementById('sensorMetric').innerText = d.metric;
             document.getElementById('sensorCoordinates').innerText = d.coords;
